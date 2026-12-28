@@ -63,3 +63,9 @@ When reporting an issue, include the Android and WebView versions, the action th
 ## Development checks after 0.7.2
 
 Completed now shows “Size unknown” when a provider omits the file size, returns null or reports a negative value. A real zero-byte file still displays zero. The development build compiled and all five Android cursor checks passed on a Moto G7 Power, including a large file size. Visual verification of the row text is pending. The installed stable app was unchanged.
+
+## Development checks after 0.7.4
+
+An offline WebView fixture reproduced a hidden sign-in frame when its query string mentioned an ad domain. Removing the broad cosmetic selector restored the frame. Network filtering still matches ad and tracker hostnames. The build and 36 filter checks passed.
+
+On the Moto with the screen off, the fixture compared filtering enabled, disabled, exempted and re-enabled. Ad visibility followed the selected setting. The sign-in form, local video readiness, adapted local quality check and download link remained available. Scripted pop-ups without a user gesture remained blocked in every mode. Visual layout, real authentication, user-initiated windows and end-to-end transfers were outside this check.

@@ -27,6 +27,20 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 
 Use OCEAN for material you have permission to save. Some sites restrict direct requests or use streaming playlists, encrypted media or unsupported players. OCEAN does not assemble playlists, remove DRM or convert formats.
 
+## Play saved videos with your phone’s player
+
+Tap a saved or linked file in **Completed**. OCEAN asks Android to open it with your preferred video player and grants read access to that file. If several players are available and no default is set, Android may ask which to use. If Android cannot launch a player, OCEAN falls back to its built-in player.
+
+To always play inside OCEAN, turn off **Settings → Downloads → Use phone player for saved videos**. This preference only affects local files.
+
+## Block ads and trackers
+
+**Settings → Ads and trackers** is on by default. The browser checks requests against a local list of known ad and tracking domains, hides common ad placeholders and restricts new windows. Filtering runs on the device and requires no extra app or VPN.
+
+If a video player or sign-in stops working, open Settings while viewing that page, select **Ads and trackers → Allow ads on this site**, then tap **Apply and reload**. The exception applies to the current hostname. You can also see the blocked request count for that page. Third-party cookies stay disabled.
+
+The built-in list has limited coverage. Ads served alongside the video by the same host may still appear. The filter only applies inside OCEAN.
+
 ## Optional VPN setup
 
 OCEAN starts with **Off · Use device network** on a fresh installation. An existing Android VPN may still route traffic. OCEAN does not include a VPN service.

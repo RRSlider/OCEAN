@@ -1,6 +1,13 @@
-# OCEAN 0.7.2 release checks
+# OCEAN 0.7.3 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.7.3
+
+- The quality selector passed 95 controlled checks across 360p, 480p, 720p, 1080p and 1440p. A live 720p selection reported a 722-pixel height. The first media document timed out. A retry passed verification and started an HTTP 206 MP4 transfer.
+- An isolated phone test decoded the page preview and confirmed the same image was cached for Progress. The full transfer and Completed image were still pending at publication.
+- All 11 Android bookmark storage and URL checks passed, along with 10 range checks, 11 filtering checks and file recognition checks. The screen stayed off for these tests. Tab and bookmark layouts and interactions still need visual verification.
+- Completed distinguishes unknown file sizes from zero-byte files. Five Android cursor checks passed.
 
 ## Thumbnail checks for 0.7.2
 

@@ -4,6 +4,8 @@ The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/rele
 
 ## What changed
 
+- **Save from a video page** — OCEAN opens a selected embedded MP4 in a temporary media document. It checks the file against available duration and resolution information before starting the background transfer. The original page stays open. Closing the preparation dialog cancels the check.
+
 - **Network transport** — Native file downloads use Android’s Chromium-based HttpEngine on Android 14 and newer. Each engine is bound to the network selected by OCEAN. Android 11–13 retain the previous HTTPS client. The system engine can have a different Chromium version from WebView. A working page player does not imply file download access.
 
 - **Completed** opens saved and linked videos in your preferred Android video player. If you have several players and no default, Android offers a choice. Turn off **Settings → Downloads → Use phone player for saved videos** to use OCEAN instead.
@@ -23,7 +25,7 @@ The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/rele
 | Ad filtering | Fixture request blocked and placeholder hidden. Eleven host matching checks passed |
 | Chromium transport on Android 15 | Full sample and HTTP 206 response from byte 65,536 matched independent SHA-256 checks. A separate restricted media request returned HTTP 403 and produced no file. |
 | Download integrity | Ten range checks passed. MP4, WebM and MKV recognized. HTML rejected |
-| Sites that restrict downloads | Open issue. Playback permission does not guarantee permission to download |
+| Standalone MP4 document | Verified a 720p transfer against an independent copy by SHA-256. Rechecked the integrated preparation step against the file length and first 32 KiB. Playback alone does not guarantee a download. |
 | Broader compatibility | Needs more testing on different devices and WebView versions |
 
 ## Reproduce the checks

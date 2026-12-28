@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.5** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.5) · [Test results](DEVELOPMENT.md)
+**0.7.6** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.6) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -8,7 +8,7 @@ Browse HTTPS pages, choose a video quality, preview the file and save it for off
 
 Android 11 or newer · Experimental · No root required · VPN off by default
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.5 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.6 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -60,6 +60,8 @@ If a video player or sign-in stops working, open Settings while viewing that pag
 The built-in list has limited coverage. Ads served alongside the video by the same host may still appear. The filter only applies inside OCEAN.
 
 ## Optional VPN setup
+
+**New in 0.7.6** — Install [OCEAN VPN](https://github.com/RRSlider/OCEAN-VPN) separately to use VPN Gate with its integrated engine. Choose **Settings → VPN settings → Open OCEAN VPN** to enable Require Android VPN and launch the companion. Connect, then return to Browser. Include Browser if you select specific apps. Finish or cancel active transfers before changing modes. Volunteer relays log connection information. Read the companion’s privacy notes first.
 
 OCEAN starts with **Off · Use device network** on a fresh installation. An existing Android VPN may still route traffic. OCEAN does not include a VPN service.
 

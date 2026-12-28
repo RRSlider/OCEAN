@@ -1,6 +1,10 @@
-# OCEAN 0.7.5 release checks
+# OCEAN 0.7.6 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.7.6
+
+On a Moto G7 Power, Browser opened the separate OCEAN VPN app from VPN settings. Browser recognized a working Japanese VPN connection and waited when it disconnected. The companion has its own [release and test notes](https://github.com/RRSlider/OCEAN-VPN/releases/latest). The previous test counts below belong to earlier releases.
 
 ## Checks for 0.7.5
 

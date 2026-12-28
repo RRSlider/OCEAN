@@ -1,12 +1,18 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.2** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.2) · [Test results](DEVELOPMENT.md)
+**0.7.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.3) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes browsing, background downloads and saved videos into three tabs.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
 Android 11 or newer · Experimental · No root required · VPN off by default
+
+## Bookmarks and tabs
+
+Tap **☆** beside the address bar and choose **Save this page**. The bookmark list is stored on this device and includes the full HTTPS address and title. Tap a bookmark to open it, **+** to open it in a new tab or **×** to remove it with confirmation.
+
+Tap **+** beside Tabs to open a new start page. You can also long-press supported HTTPS links and choose **Open in new tab**. OCEAN supports six open tabs.
 
 ## Install and try it
 
@@ -22,7 +28,7 @@ The single APK includes the browser, native downloader and playback components. 
 Open a page or share an HTTPS link to OCEAN from another app. The arrow turns teal when OCEAN detects a player or source. Some pages expose the file only after you press Play.
 
 - **Save** — Choose **Download** and tap **Save**. For embedded MP4 links, OCEAN opens the video in a temporary media document and checks its resolution and duration when available. Your original tab stays open. Wait for the file to appear in **Progress** before closing the browser.
-- **Video thumbnails** — OCEAN tries the matching player poster first. If no poster is specified on a single-video page, it looks for a social preview image. The browser may request that image from the site. Progress and Completed reuse cached previews when available. Completed otherwise reads frames locally.
+- **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Completed reuse cached previews when available. Completed otherwise reads frames locally.
 - **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
 - **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
 - **Duplicate checks** — OCEAN compares the current transfer, saved files and linked downloads. Renaming files or changing URLs can affect matching.

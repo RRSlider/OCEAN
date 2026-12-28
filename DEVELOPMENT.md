@@ -85,3 +85,7 @@ Custom text buttons now expose the Android button role and support keyboard focu
 ### Save video and tab changes
 
 The download listener now ignores inactive tabs. A delayed duplicate check cannot reopen a previous page’s Save video dialog after navigation, switching tabs or choosing a newer video. The development build and eight request lifecycle checks passed, including two tabs with the same URL. Filter, duplicate and download label regression checks also passed. Visual testing during a live tab switch is pending.
+
+### Download failure messages
+
+Progress and notifications now distinguish sign-in requests, unavailable files, rate limits and server errors. The message area can grow with the text. Local checks covered 33 download label cases, 10 range cases, 55 saved-quality cases, 36 filter cases and eight save request cases. The build passed. Real server responses and visual wrapping remain unverified.

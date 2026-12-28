@@ -1,0 +1,31 @@
+# OCEAN development builds
+
+The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). Development builds use a single browser and downloader. No separate browser is required.
+
+## What changed
+
+- **Download** opens the OCEAN save window. The quality picker and progress view no longer launch or track another browser.
+- **Play** on a detected MP4 uses the existing page player when available. OCEAN requests a preview frame from that player when browser permissions allow it. On direct MP4 links, Play opens the built-in Media3 player.
+- **Save buffered video** becomes available for a fully cached MP4 in the Media3 player. The temporary cache holds up to 512 MiB. It cannot save arbitrary WebView buffers.
+- **Settings → Ads and trackers** controls a built-in domain list, common ad placeholders and new windows. Allow a specific site if filtering affects a player or sign-in. The list is limited and does not cover every ad.
+- **Server refusals** are reported separately for pages and downloads. The player stops retrying HTTP 401 and 403 responses.
+
+## Checks before promotion
+
+| Check | Result |
+| --- | --- |
+| Native MP4 transfer and buffered save | Both matched the MDN sample byte for byte |
+| Existing page player | One media request for playback and thumbnail on the Android test fixture |
+| Ad filtering | Fixture request blocked and placeholder hidden. Eleven host matching checks passed |
+| Download integrity | Ten range checks passed. MP4, WebM and MKV recognized. HTML rejected |
+| Sites that restrict downloads | Open issue. Playback permission does not guarantee permission to download |
+| Broader compatibility | Needs more testing on different devices and WebView versions |
+
+## Reproduce the checks
+
+1. In Settings, try the MDN video. Tap Play, wait for the buffer to fill, save, and check Completed.
+2. On a page you control with a direct MP4, check that the arrow opens the picker. Play should use the current video. Save should show progress in OCEAN.
+3. Compare playback with filtering on and with a site exception. Check that the exception applies only to that host.
+4. On a controlled endpoint that returns HTTP 403, confirm that OCEAN reports the refusal and leaves no partial file in Completed.
+
+When reporting an issue, include the Android and WebView versions, the action that failed, and the displayed status. Keep session cookies, private links and signed media URLs out of reports.

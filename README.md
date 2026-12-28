@@ -1,5 +1,7 @@
 # OCEAN Browser · Android video downloader
 
+> **Development branch** · [Preview changes and test results](DEVELOPMENT.md). The installation guide below describes the stable release.
+
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes browsing, background downloads and saved videos into three tabs.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)

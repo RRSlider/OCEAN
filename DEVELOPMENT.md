@@ -73,3 +73,7 @@ On the Moto with the screen off, the fixture compared filtering enabled, disable
 ### Duplicate detection for rounded resolutions
 
 Development now recognizes a saved video by its measured height and an explicit filename quality label within two pixels. This prevents a 722-pixel file labelled 720p from appearing available again in the quality picker. The build, 55 saved-quality checks, 36 filter checks, 10 range checks and file recognition checks passed locally. Visual confirmation of the Saved indicator and disabled download button is pending.
+
+### Paused transfer labels
+
+Both quality pickers now distinguish paused downloads from active ones. A paused copy still prevents duplicate downloads. Trying to save another file while paused directs you to Progress to resume or cancel. The development build, 10 label checks, 55 duplicate checks and 36 filter checks passed. Visual checks of the paused badge and tab at large font sizes remain pending.

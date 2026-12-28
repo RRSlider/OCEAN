@@ -1,6 +1,12 @@
-# OCEAN 0.7.3 release checks
+# OCEAN 0.7.4 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.7.4
+
+An offline test app on a Moto G7 Power passed 25 checks covering player discovery, selection, read-only file access, reset, history, deletion, pause, checkpoint restoration and cancellation. The worker was started directly after verifying job registration. Automatic scheduling, playback handoff and visual layout remain unverified. The display remained off.
+
+The updater passed 13 release URL and version tests. The APK signature and alignment were verified. The manifest no longer requests package installation. The Play Protect classification remains unverified.
 
 ## Checks for 0.7.3
 

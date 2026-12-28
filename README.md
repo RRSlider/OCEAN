@@ -1,12 +1,14 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.3) · [Test results](DEVELOPMENT.md)
+**0.7.4** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.4) · [Test results](DEVELOPMENT.md)
 
-Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes browsing, background downloads and saved videos into three tabs.
+Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
 Android 11 or newer · Experimental · No root required · VPN off by default
+
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. Version 0.7.4 removes the APK installer and its permission. Google’s assessment of this version has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -39,9 +41,15 @@ Use OCEAN for material you have permission to save. Some sites restrict direct r
 
 ## Play saved videos with your phone’s player
 
-Tap a saved or linked file in **Completed**. OCEAN asks Android to open it with your preferred video player and grants read access to that file. If several players are available and no default is set, Android may ask which to use. If Android cannot launch a player, OCEAN falls back to its built-in player.
+The first time you open a saved or linked video in **Completed**, choose a compatible phone player or OCEAN. OCEAN remembers that choice for future downloads without changing Android’s default. If the chosen app is unavailable for a file, choose another compatible app or use the built-in player. If none is available, OCEAN plays the file internally. External players receive read access to the selected file.
 
-To always play inside OCEAN, turn off **Settings → Downloads → Use phone player for saved videos**. This preference only affects local files.
+Use **Settings → Downloads → Default player** to choose again next time or always use OCEAN.
+
+## Manage downloads and history
+
+- **Progress** lets you pause, resume or cancel. A paused transfer stays paused until resumed. Servers without safe resume support can require a restart. Cancelling discards partial data.
+- **Completed** asks before permanently deleting an OCEAN file. Removing a linked file leaves its original intact.
+- **History** is off by default. Turn it on to save up to 100 recent page addresses and titles locally. Remove individual entries or clear the list. Turning history off stops new entries and preserves existing ones.
 
 ## Block ads and trackers
 
@@ -66,14 +74,12 @@ The in-app guide is under **Settings → How to set up a VPN**. This app-level c
 
 ## Updates
 
-Under **Settings → App updates**, choose **Check at launch** (on by default), **Auto-download on Wi-Fi** (off by default), or **Check now**. The automatic download option requires launch checks and unmetered Wi-Fi. Checks contact GitHub’s latest stable release API after the selected network becomes available.
-
-OCEAN checks the release asset size and SHA-256 digest, package name, version and signing certificate. Android asks before installing. If prompted, allow OCEAN to install apps for the update. You may revoke that permission afterward. Manual updates are available from Releases. Install over the existing app to keep its data.
+Use **Settings → App updates** to toggle **Check at launch** or select **Check now**. Checks use your selected network to read GitHub release metadata. When a newer version is available, **View on GitHub** opens the release in another app using that app’s network settings. OCEAN does not download or install updates.
 
 ## Permissions and privacy
 
 - Internet and network state support browsing, downloads, release checks and optional VPN detection. The default search engine is DuckDuckGo. VPN mode checks connectivity through connectivitycheck.gstatic.com.
-- Notifications report transfer progress. Boot permission supports Android’s persisted download job. The package installation permission supports user-approved updates. The directory permission is for the optional relay helper.
+- Notifications report transfer progress. Boot permission supports Android’s persisted download job. The directory permission is for the optional relay helper.
 - WebView can retain site cookies and cache. Pending transfers store links and resume information locally. Links can contain private tokens. Downloaded media is visible through Android’s shared storage. A VPN does not guarantee anonymity.
 - Report issues with Android version, WebView version and steps to reproduce. Remove private URLs, cookies and identifiers before posting.
 

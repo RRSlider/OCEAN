@@ -1,6 +1,6 @@
-# OCEAN development builds
+# OCEAN 0.7.0 release checks
 
-The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). Development builds use a single browser and downloader. No separate browser is required.
+The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
 
 ## What changed
 
@@ -16,7 +16,7 @@ The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/rele
 - **Settings → Ads and trackers** controls a built-in domain list, common ad placeholders and new windows. Allow a specific site if filtering affects a player or sign-in. The list is limited and does not cover every ad.
 - **Server refusals** are reported separately for pages and downloads. The player stops retrying HTTP 401 and 403 responses.
 
-## Checks before promotion
+## Verification
 
 | Check | Result |
 | --- | --- |

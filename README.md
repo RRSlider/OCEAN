@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-> **Development branch** · [Preview changes and test results](DEVELOPMENT.md). The installation guide below describes the stable release.
+**0.7.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes browsing, background downloads and saved videos into three tabs.
 
@@ -15,17 +15,18 @@ Android 11 or newer · Experimental · No root required · VPN off by default
 3. Open **Settings → Try sample video · MDN**. Review the thumbnail and tap **Save**.
 4. Follow the transfer under **Progress**. Open **Completed** to play it or find the file in **Download/OCEAN**.
 
-The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. No companion app is required for ordinary use.
+The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. Browsing and downloading work entirely in OCEAN. No external browser, VPN or root access is required.
 
 ## Download a video from a website
 
 Open a page or share an HTTPS link to OCEAN from another app. The arrow turns teal when OCEAN detects a player or source. Some pages expose the file only after you press Play.
 
+- **Save** — Choose **Download** and tap **Save**. For embedded MP4 links, OCEAN opens the video in a temporary media document and checks its resolution and duration when available. Your original tab stays open. Wait for the file to appear in **Progress** before closing the browser.
 - **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
-- **Preview** — The Save video window shows the filename, host and destination. It may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
+- **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
 - **Duplicate checks** — OCEAN compares the current transfer, saved files and linked downloads. Renaming files or changing URLs can affect matching.
 - **Background transfers** — One native download runs at a time. Android can reschedule it after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
-- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Add existing files through Completed. The experimental Play & Cache action for direct MP4 files is disabled by default and can use up to 512 MB of temporary storage.
+- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Add existing files through Completed. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
 Use OCEAN for material you have permission to save. Some sites restrict direct requests or use streaming playlists, encrypted media or unsupported players. OCEAN does not assemble playlists, remove DRM or convert formats.
 
@@ -54,7 +55,7 @@ OCEAN starts with **Off · Use device network** on a fresh installation. An exis
 
 The in-app guide is under **Settings → How to set up a VPN**. This app-level check cannot enforce a device firewall or protect other apps. For device-wide blocking, review Android’s always-on VPN and block-without-VPN options.
 
-**Optional integrations** — Automatic VPN Gate requires a separately installed, signature-compatible OCEAN Directory helper and OpenVPN for Android. The control is unavailable without the helper. Neither is distributed here. Directory requests can occur before a tunnel exists. Volunteer relays may route other apps and [log traffic](https://www.vpngate.net/en/about_abuse.aspx). Brave Nightly is optional for external handoff. It receives the selected URL and manages its own transfers, cookies, permissions and network routing.
+**Optional integrations** — Automatic VPN Gate requires a separately installed, signature-compatible OCEAN Directory helper and OpenVPN for Android. The control is unavailable without the helper. Neither is distributed here. Directory requests can occur before a tunnel exists. Volunteer relays may route other apps and [log traffic](https://www.vpngate.net/en/about_abuse.aspx).
 
 ## Updates
 

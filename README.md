@@ -1,14 +1,14 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.6** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.6) · [Test results](DEVELOPMENT.md)
+**0.7.7** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.7) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
-Android 11 or newer · Experimental · No root required · VPN off by default
+Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.6 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.7 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -23,7 +23,7 @@ Tap **+** beside Tabs to open a new start page. You can also long-press supporte
 3. Open **Settings → Try sample video · MDN**. Review the thumbnail and tap **Save**.
 4. Follow the transfer under **Progress**. Open **Completed** to play it or find the file in **Download/OCEAN**.
 
-The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. Browsing and downloading work entirely in OCEAN. No external browser, VPN or root access is required.
+The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. Browsing and downloading work entirely in OCEAN. No external browser or root access is required.
 
 ## Download a video from a website
 
@@ -53,36 +53,25 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 
 ## Block ads and trackers
 
-**Settings → Ads and trackers** is on by default. The browser checks requests against a local list of known ad and tracking domains, hides common ad placeholders and restricts new windows. Filtering runs on the device and requires no extra app or VPN.
+**Settings → Ads and trackers** is on by default. The browser checks requests against a local list of known ad and tracking domains, hides common ad placeholders and restricts new windows. Filtering runs on the device and requires no extra app.
 
 If a video player or sign-in stops working, open Settings while viewing that page, select **Ads and trackers → Allow ads on this site**, then tap **Apply and reload**. The exception applies to the current hostname. You can also see the blocked request count for that page. Third-party cookies stay disabled.
 
 The built-in list has limited coverage. Ads served alongside the video by the same host may still appear. The filter only applies inside OCEAN.
 
-## Optional VPN setup
+## Network behavior
 
-**New in 0.7.6** — Install [OCEAN VPN](https://github.com/RRSlider/OCEAN-VPN) separately to use VPN Gate with its integrated engine. Choose **Settings → VPN settings → Open OCEAN VPN** to enable Require Android VPN and launch the companion. Connect, then return to Browser. Include Browser if you select specific apps. Finish or cancel active transfers before changing modes. Volunteer relays log connection information. Read the companion’s privacy notes first.
-
-OCEAN starts with **Off · Use device network** on a fresh installation. An existing Android VPN may still route traffic. OCEAN does not include a VPN service.
-
-1. Install a VPN client you trust. Connect through that app, approve Android’s prompt and make sure OCEAN is included if your VPN uses per-app routing.
-2. Open **Settings → VPN settings → Require Android VPN**. Return to OCEAN from Android settings.
-3. Reopen VPN settings and look for **Active VPN**. OCEAN checks the Android VPN transport and an HTTPS connectivity check. A blocked check can prevent access. If the VPN drops, OCEAN waits for a working connection. Reconnect in your VPN app.
-4. To allow ordinary traffic again, finish or cancel any active transfer, choose **Off · Use device network** and confirm. The selection persists across restarts. Disconnect separately in the VPN client if necessary.
-
-The in-app guide is under **Settings → How to set up a VPN**. This app-level check cannot enforce a device firewall or protect other apps. For device-wide blocking, review Android’s always-on VPN and block-without-VPN options.
-
-**Optional integrations** — Automatic VPN Gate requires a separately installed, signature-compatible OCEAN Directory helper and OpenVPN for Android. The control is unavailable without the helper. Neither is distributed here. Directory requests can occur before a tunnel exists. Volunteer relays may route other apps and [log traffic](https://www.vpngate.net/en/about_abuse.aspx).
+OCEAN follows Android’s default connection. When upgrading from earlier versions, previous in-app connection requirements no longer apply. Pending downloads may resume over Wi-Fi or mobile data. Set any required traffic restrictions in Android before installing.
 
 ## Updates
 
-Use **Settings → App updates** to toggle **Check at launch** or select **Check now**. Checks use your selected network to read GitHub release metadata. When a newer version is available, **View on GitHub** opens the release in another app using that app’s network settings. OCEAN does not download or install updates.
+Use **Settings → App updates** to toggle **Check at launch** or select **Check now**. Checks use Android’s default network to read GitHub release metadata. When a newer version is available, **View on GitHub** opens the release in another app using that app’s network settings. OCEAN does not download or install updates.
 
 ## Permissions and privacy
 
-- Internet and network state support browsing, downloads, release checks and optional VPN detection. The default search engine is DuckDuckGo. VPN mode checks connectivity through connectivitycheck.gstatic.com.
-- Notifications report transfer progress. Boot permission supports Android’s persisted download job. The directory permission is for the optional relay helper.
-- WebView can retain site cookies and cache. Pending transfers store links and resume information locally. Links can contain private tokens. Downloaded media is visible through Android’s shared storage. A VPN does not guarantee anonymity.
+- Internet and network state support browsing, downloads and release checks. The default search engine is DuckDuckGo.
+- Notifications report transfer progress. Boot permission supports Android’s persisted download job.
+- WebView can retain site cookies and cache. Pending transfers store links and resume information locally. Links can contain private tokens. Downloaded media is visible through Android’s shared storage.
 - Report issues with Android version, WebView version and steps to reproduce. Remove private URLs, cookies and identifiers before posting.
 
 ## Distribution and licenses

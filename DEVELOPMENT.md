@@ -1,10 +1,12 @@
-# OCEAN 0.7.6 release checks
+# OCEAN 0.7.7 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
 
-## Checks for 0.7.6
+## Checks for 0.7.7
 
-On a Moto G7 Power, Browser opened the separate OCEAN VPN app from VPN settings. Browser recognized a working Japanese VPN connection and waited when it disconnected. The companion has its own [release and test notes](https://github.com/RRSlider/OCEAN-VPN/releases/latest). The previous test counts below belong to earlier releases.
+Upgraded 0.7.6 in place on a Moto G7 Power running Android 15. Checked the simplified Settings screen, saved the MDN flower sample, confirmed the 1,128,375-byte file appeared in Completed, verified H.264 video at 960 × 540 with AAC audio and removed the test file using Delete. The installed APK matched the release APK byte for byte.
+
+142 local checks passed across download labels, filtering, range requests, save requests and saved quality detection. This release follows Android’s default network. Cellular handoff and independent Play Protect assessment were not tested.
 
 ## Checks for 0.7.5
 

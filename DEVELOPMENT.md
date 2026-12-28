@@ -46,3 +46,7 @@ An isolated test app on a Moto G7 Power used a local sample with the display off
 4. On a controlled endpoint that returns HTTP 403, confirm that OCEAN reports the refusal and leaves no partial file in Completed.
 
 When reporting an issue, include the Android and WebView versions, the action that failed, and the displayed status. Keep session cookies, private links and signed media URLs out of reports.
+
+## Development checks after 0.7.2
+
+Completed now shows “Size unknown” when a provider omits the file size, returns null or reports a negative value. A real zero-byte file still displays zero. The development build compiled and all five Android cursor checks passed on a Moto G7 Power, including a large file size. Visual verification of the row text is pending. The installed stable app was unchanged.

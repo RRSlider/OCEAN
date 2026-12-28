@@ -1,6 +1,12 @@
-# OCEAN 0.7.0 release checks
+# OCEAN 0.7.1 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Thumbnail checks for 0.7.1
+
+An isolated test app on a Moto G7 Power used a local sample with the display off. It extracted a 480×270 picker frame, a 320×180 pending frame and a 360×203 completed frame. Cache reuse and rejection of invalid image data passed. Visual layout remains unchecked.
+
+## Previous release (0.7.0)
 
 ## What changed
 

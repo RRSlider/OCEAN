@@ -81,3 +81,7 @@ Both quality pickers now distinguish paused downloads from active ones. A paused
 ### Accessible actions and tab controls
 
 Custom text buttons now expose the Android button role and support keyboard focus. The selected section and active browser tab expose their selection state. Close buttons include the tab number and title. A screen-off Moto fixture verified the accessibility delegate’s button role and checked the detached view’s focus, click handling, label and state changes. The development build passed. Full accessibility tree inspection, TalkBack navigation and visual layout remain pending.
+
+### Save video and tab changes
+
+The download listener now ignores inactive tabs. A delayed duplicate check cannot reopen a previous page’s Save video dialog after navigation, switching tabs or choosing a newer video. The development build and eight request lifecycle checks passed, including two tabs with the same URL. Filter, duplicate and download label regression checks also passed. Visual testing during a live tab switch is pending.

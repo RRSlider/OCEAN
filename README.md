@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.7** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.7) · [Test results](DEVELOPMENT.md)
+**0.7.8** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.8) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -8,7 +8,7 @@ Browse HTTPS pages, choose a video quality, preview the file and save it for off
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.7 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.8 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -62,6 +62,10 @@ The built-in list has limited coverage. Ads served alongside the video by the sa
 ## Network behavior
 
 OCEAN follows Android’s default connection. When upgrading from earlier versions, previous in-app connection requirements no longer apply. Pending downloads may resume over Wi-Fi or mobile data. Set any required traffic restrictions in Android before installing.
+
+## Player selection
+
+Choose **Settings → Default player** to see compatible apps with their icons and names. Pick an app or OCEAN, or choose on next playback. The first choice is saved for future downloads. External players are installed separately.
 
 ## Updates
 

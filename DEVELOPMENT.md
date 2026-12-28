@@ -1,6 +1,10 @@
-# OCEAN 0.7.7 release checks
+# OCEAN 0.7.8 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.7.8
+
+Tested the icon picker on a Moto G7 Power with Gallery, mpv, VLC Nightly and OCEAN. All 142 local checks passed.
 
 ## Checks for 0.7.7
 

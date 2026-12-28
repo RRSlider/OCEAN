@@ -77,3 +77,7 @@ Development now recognizes a saved video by its measured height and an explicit 
 ### Paused transfer labels
 
 Both quality pickers now distinguish paused downloads from active ones. A paused copy still prevents duplicate downloads. Trying to save another file while paused directs you to Progress to resume or cancel. The development build, 10 label checks, 55 duplicate checks and 36 filter checks passed. Visual checks of the paused badge and tab at large font sizes remain pending.
+
+### Accessible actions and tab controls
+
+Custom text buttons now expose the Android button role and support keyboard focus. The selected section and active browser tab expose their selection state. Close buttons include the tab number and title. A screen-off Moto fixture verified the accessibility delegate’s button role and checked the detached view’s focus, click handling, label and state changes. The development build passed. Full accessibility tree inspection, TalkBack navigation and visual layout remain pending.

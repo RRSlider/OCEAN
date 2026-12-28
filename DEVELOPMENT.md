@@ -69,3 +69,7 @@ Completed now shows “Size unknown” when a provider omits the file size, retu
 An offline WebView fixture reproduced a hidden sign-in frame when its query string mentioned an ad domain. Removing the broad cosmetic selector restored the frame. Network filtering still matches ad and tracker hostnames. The build and 36 filter checks passed.
 
 On the Moto with the screen off, the fixture compared filtering enabled, disabled, exempted and re-enabled. Ad visibility followed the selected setting. The sign-in form, local video readiness, adapted local quality check and download link remained available. Scripted pop-ups without a user gesture remained blocked in every mode. Visual layout, real authentication, user-initiated windows and end-to-end transfers were outside this check.
+
+### Duplicate detection for rounded resolutions
+
+Development now recognizes a saved video by its measured height and an explicit filename quality label within two pixels. This prevents a 722-pixel file labelled 720p from appearing available again in the quality picker. The build, 55 saved-quality checks, 36 filter checks, 10 range checks and file recognition checks passed locally. Visual confirmation of the Saved indicator and disabled download button is pending.

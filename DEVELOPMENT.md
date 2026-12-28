@@ -1,6 +1,10 @@
-# OCEAN 0.7.4 release checks
+# OCEAN 0.7.5 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.7.5
+
+The Moto G7 Power passed 25 offline checks. Another 142 local checks covered download messages, quality matching, filters, save requests and range handling. An offline test app exercised the main screens, tabs, bookmarks, settings and quality picker with sample content. The paused quality was marked and its download action disabled. The picker now exits safely if its page address disappears. The earlier notes below describe checks at each development stage. Live network behavior, TalkBack navigation and large-font layout were outside this visual pass.
 
 ## Checks for 0.7.4
 

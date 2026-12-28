@@ -4,6 +4,8 @@ The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/rele
 
 ## What changed
 
+- **Completed** opens saved and linked videos in your preferred Android video player. If you have several players and no default, Android offers a choice. Turn off **Settings → Downloads → Use phone player for saved videos** to use OCEAN instead.
+
 - **Download** opens the OCEAN save window. The quality picker and progress view no longer launch or track another browser.
 - **Play** on a detected MP4 uses the existing page player when available. OCEAN requests a preview frame from that player when browser permissions allow it. On direct MP4 links, Play opens the built-in Media3 player.
 - **Save buffered video** becomes available for a fully cached MP4 in the Media3 player. The temporary cache holds up to 512 MiB. It cannot save arbitrary WebView buffers.

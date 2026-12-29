@@ -1,6 +1,14 @@
-# OCEAN 0.9.2 release checks
+# OCEAN 0.9.3 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.9.3
+
+494 local checks passed. Moto G7 Power tests on Android 15 used a Japanese VPN connection. The embedded MDN HTML video demo exposed MP4 and WebM in OCEAN. Both transfers wrote data concurrently. The queued third file started when the first slot opened. The WebM matched the same file downloaded using another Android downloader, byte for byte. The comparison covered file integrity. Transfer speed was not benchmarked.
+
+Separate tests covered queue reordering and removal, duplicate suppression, cancelling one transfer, and pausing another while its neighbor finished. The paused transfer resumed via HTTP 206 at its saved offset. A fixture checked lazy sources, Open Graph and structured data against ads, cleartext links, playlist and byte-range exclusions.
+
+Two public profile previews each listed six videos. Two selected posts from one profile downloaded concurrently and decoded on the phone with audio. Repeating the selection skipped both. Private content, a full profile archive and all possible site layouts were outside the test.
 
 ## Checks for 0.9.2
 

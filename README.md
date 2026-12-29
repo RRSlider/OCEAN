@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.9.2** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.2) · [Test results](DEVELOPMENT.md)
+**0.9.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.3) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.2 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.3 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -35,11 +35,23 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 - **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Completed reuse cached previews when available. Completed otherwise reads frames locally.
 - **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
 - **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
-- **Duplicate checks** — OCEAN compares the current transfer, the queue and files in the selected folder. Renaming files or changing URLs can affect matching.
-- **Background transfers** — One native download runs at a time. Android can reschedule it after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
+- **Duplicate checks** — OCEAN compares both current transfers, the queue and files in the selected folder. Renaming files or changing URLs can affect matching.
+- **Background transfers** — Up to two downloads run at a time. Android can reschedule them after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
 - **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Completed to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
 Use OCEAN for material you have permission to save. Some sites restrict direct requests or use streaming playlists, encrypted media or unsupported players. OCEAN does not assemble playlists, remove DRM or convert formats.
+
+## Select public Instagram posts
+
+1. Open an Instagram profile in OCEAN or share a profile link to OCEAN. Tap the download arrow and choose **Find public videos**.
+2. Choose a post to check its public player. For a batch, tap **Select posts**, check the posts you want and tap **Queue selected**.
+3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Completed folder and posts already in the queue.
+
+The picker uses the site's public preview, which may contain only a few recent videos. It does not enumerate a whole account. For a single public Reel or post, use its direct link and choose **Open public player** if offered. Batch mode checks for a direct MP4 on the public player. Private posts, sign-in requirements, region restrictions and unavailable previews can prevent detection. Use only for content you have permission to save. OCEAN is independent of Instagram.
+
+## Video detection
+
+OCEAN checks video elements, lazy-loaded sources, accessible embedded frames, media links and structured page metadata. File types appear beside quality labels. Playlists and partial media segments are excluded from the direct file picker. A detected link can still expire or fail verification.
 
 ## Play saved videos with your phone’s player
 
@@ -56,7 +68,7 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 
 ## Manage downloads and history
 
-- **Progress** runs one transfer with up to 30 waiting. Move a waiting item to the front or remove it. Pause, resume and cancel affect the active item. Cancelling discards partial data. Links can expire while waiting.
+- **Progress** runs up to two transfers with up to 30 waiting. Each transfer has its own progress, thumbnail and notification. Move a waiting item to the front or remove it. Pause, resume and cancel affect just the selected item. Pausing keeps its place in the two active slots. Cancelling discards partial data. Links can expire while waiting.
 - **Completed** shows one folder at a time. Pull down at the top to rescan it. Tap the folder name to change locations or reset to **Downloads/Ocean Downloader**. Android limits the default view to files OCEAN can see. An explicitly chosen folder lists its immediate video files. Files moved outside it disappear after refresh.
 - **Upgrading** leaves existing files in place. Choose your former **Downloads/OCEAN** folder to view its videos. New downloads use the selected folder. Each queued transfer remembers its original destination. Custom destinations use a temporary MediaStore file and may require space for two copies.
 - Website titles and quality labels are used when available. Tap a video to play it. Use **⋮** to share or locate a video. Files downloaded by OCEAN also have rename and confirmed deletion options.

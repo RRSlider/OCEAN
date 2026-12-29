@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.9.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.0) · [Test results](DEVELOPMENT.md)
+**0.9.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.1) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -61,6 +61,14 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 - **Upgrading** leaves existing files in place. Choose your former **Downloads/OCEAN** folder to view its videos. New downloads use the selected folder. Each queued transfer remembers its original destination. Custom destinations use a temporary MediaStore file and may require space for two copies.
 - Website titles and quality labels are used when available. Tap a video to play it. Use **⋮** to share or locate a video. Files downloaded by OCEAN also have rename and confirmed deletion options.
 - **History** is off by default. Turn it on to save up to 100 recent page addresses and titles locally. Remove individual entries or clear the list. Turning history off stops new entries and preserves existing ones.
+
+## Private gallery
+
+Open **Completed → Private gallery** and choose a unique 6–12 digit PIN. To move a download, open its **⋮** menu and choose **Move to private gallery**. OCEAN checks the encrypted copy before removing the original. Linked videos use **Copy to private gallery**, which leaves the public file visible. Check the result before assuming the original is gone.
+
+Private videos have no thumbnail previews. Unlock to see titles, play inside OCEAN, export a visible copy to your selected folder or permanently delete a private file. The gallery locks when you leave it or after two minutes of inactivity while playback is stopped. Use **Lock now** to lock immediately.
+
+**Keep a separate backup.** There is no PIN recovery. Clearing app data, uninstalling OCEAN or losing the device key can permanently block access. Export before switching phones. The gallery encrypts video data and names with Google Tink Streaming AEAD. The gallery key is protected by the PIN and Android Keystore. File sizes and counts may still be inferred on a compromised device. Moving a file cannot erase old copies, external thumbnails, notifications already recorded by Android or browsing history. A rooted or compromised phone can expose unlocked content.
 
 ## Block ads and trackers
 

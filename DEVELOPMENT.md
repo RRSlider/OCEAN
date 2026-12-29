@@ -1,6 +1,12 @@
-# OCEAN 0.9.0 release checks
+# OCEAN 0.9.1 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.9.1
+
+478 local checks passed. On a Moto G7 Power running Android 15, the signed build passed PIN mismatch and wrong PIN checks, unlock, explicit lock, background lock, the inactivity callback and the secure window flag check. The test used a disposable MP4 and temporary gallery. It checked that a move removed the sample from Completed, a copy preserved the original, the encrypted file did not contain the title in plaintext and a missing input did not leave a partial import.
+
+Additional checks covered reading across encrypted segments, rejecting a modified segment, playback progress, byte-for-byte public export and permanent deletion. Tests ran with the physical display off. They did not assess visual layout, wait out the full timeout or cover every storage provider. The private gallery uses a PIN. No biometric enrollment is needed.
 
 ## Checks for 0.9.0
 

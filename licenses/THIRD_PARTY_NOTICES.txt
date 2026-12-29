@@ -1,5 +1,6 @@
 OCEAN Browser | Third-party software
 The following libraries are distributed under Apache License 2.0 (Apache-2.0.txt).
+Google Tink Android 1.24.0 | Copyright Google LLC | https://github.com/tink-crypto/tink-java
 Android Open Source Project and AndroidX contributors
 https://github.com/androidx/media
 Media3 1.5.1 (common, container, datasource, decoder, extractor, database, exoplayer)

@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.9.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.1) · [Test results](DEVELOPMENT.md)
+**0.9.2** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.2) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.2 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -62,13 +62,20 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 - Website titles and quality labels are used when available. Tap a video to play it. Use **⋮** to share or locate a video. Files downloaded by OCEAN also have rename and confirmed deletion options.
 - **History** is off by default. Turn it on to save up to 100 recent page addresses and titles locally. Remove individual entries or clear the list. Turning history off stops new entries and preserves existing ones.
 
-## Private gallery
+## Private gallery and portable vaults
 
-Open **Completed → Private gallery** and choose a unique 6–12 digit PIN. To move a download, open its **⋮** menu and choose **Move to private gallery**. OCEAN checks the encrypted copy before removing the original. Linked videos use **Copy to private gallery**, which leaves the public file visible. Check the result before assuming the original is gone.
+Open **Completed → Private gallery**. Choose where private videos will live before moving them.
 
-Private videos have no thumbnail previews. Unlock to see titles, play inside OCEAN, export a visible copy to your selected folder or permanently delete a private file. The gallery locks when you leave it or after two minutes of inactivity while playback is stopped. Use **Lock now** to lock immediately.
+- **Local gallery** uses a 6–12 digit PIN and Android Keystore. Uninstalling OCEAN or clearing its data deletes these videos. Upgrading leaves them in place.
+- **Create portable vault** lets you choose an empty folder in shared storage, such as a new folder under Documents. Pick a long, unique passphrase of at least 12 characters. Save it somewhere safe. OCEAN needs temporary free space for an encrypted copy during imports.
+- To transfer older videos, unlock the portable vault and choose **Import local gallery**. Enter your local PIN. OCEAN copies and verifies the videos, keeping the originals. Repeat imports create duplicates. Check the copies before removing originals.
+- For new videos, open **⋮ → Move to private gallery** in Completed. Check the destination on the confirmation screen. OCEAN verifies the encrypted copy before removing the original. **Copy to private gallery** leaves the public file visible.
 
-**Keep a separate backup.** There is no PIN recovery. Clearing app data, uninstalling OCEAN or losing the device key can permanently block access. Export before switching phones. The gallery encrypts video data and names with Google Tink Streaming AEAD. The gallery key is protected by the PIN and Android Keystore. File sizes and counts may still be inferred on a compromised device. Moving a file cannot erase old copies, external thumbnails, notifications already recorded by Android or browsing history. A rooted or compromised phone can expose unlocked content.
+**After reinstalling**, choose **Open existing vault**, grant access to the same folder and enter the passphrase. Keep the entire folder together, including **ocean-v1.key** and every **.vault** file. Do not rename the files. Back up the folder separately. Losing the key file or forgetting the passphrase can permanently prevent recovery. Use a writable location that supports random access. The tested location was local shared storage on Android 15.
+
+**Enable biometric unlock** is optional on compatible devices. Android authenticates you and authorizes a device-bound key. OCEAN receives no fingerprint image. After reinstalling or changing biometric enrollment, use your passphrase or local PIN and enable biometrics again. Any strong biometric enrolled on that device may authorize access.
+
+Titles and video data use Google Tink streaming encryption. Private videos have no thumbnail previews. Unlock to play, export a visible copy or delete. Lock manually or leave the gallery to lock it. It also locks after two minutes of inactivity when playback is stopped. Encrypted file sizes and counts are visible. Moving files cannot erase backups, browsing history, old external thumbnails or notification history. A compromised device may expose unlocked videos.
 
 ## Block ads and trackers
 

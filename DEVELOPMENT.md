@@ -1,6 +1,14 @@
-# OCEAN 0.9.1 release checks
+# OCEAN 0.9.2 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.9.2
+
+478 local checks passed. On a Moto G7 Power with Android 15, an isolated OCEAN installation used the same compiled DEX code as the signed release. The tester enabled fingerprint unlock, locked the gallery and unlocked it with a second touch. Cancelling another prompt kept it locked.
+
+The test moved a disposable MP4 into a portable vault in shared Documents storage and uninstalled the isolated app. The encrypted video and key file retained identical SHA-256 hashes. After reinstalling, the tester granted folder access again. OCEAN rejected a wrong passphrase and restored the original title and all 1,128,375 video bytes using the correct passphrase. Biometric authorization did not persist across reinstall.
+
+Further checks covered playback after recovery, importing a local PIN gallery, byte-for-byte export, deleting the portable copy and reopening the intact local original. The regular installation was upgraded in place. Other document providers and cross-device recovery were not tested.
 
 ## Checks for 0.9.1
 

@@ -1,14 +1,16 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.8** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.8) · [Test results](DEVELOPMENT.md)
+**0.7.9** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.9) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
+
+Search Completed by filename or History by title and site. URL labels hide query strings and fragments. Saved links retain their full destinations.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.8 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.9 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 

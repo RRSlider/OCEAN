@@ -4,7 +4,7 @@ The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/rele
 
 ## Checks for 1.0.2
 
-505 local checks passed. The final build resumed a paused 20 MB transfer at byte 102524 with HTTP 206 and matched the original SHA-256. Verified the signed APK, alignment and signing certificate continuity. On a Moto G7 Power with Android 15, Highlights sampled a local clip near 7, 28 and 48 seconds. Switching back restored continuous playback. Detection found both direct formats on the MDN example. A controlled WebView fixture exposed lazy-loaded media in an open shadow root, nested structured video metadata and 720p and 1080p variants for a single post. Four live public Instagram embeds each offered only one direct file matching a previously tested 720p download.
+505 local checks passed. The 1.0.2 downloader resumed a paused 20 MB transfer at byte 102524 with HTTP 206 and matched the original SHA-256. Verified the signed APK, alignment and signing certificate continuity. On a Moto G7 Power with Android 15, Highlights sampled eight positions in a local clip and looped after about 8.35 seconds of observation. Actual positions depend on available keyframes. Switching back restored continuous playback. Detection found both direct formats on the MDN example. A controlled WebView fixture exposed lazy-loaded media in an open shadow root, nested structured video metadata and 720p and 1080p variants for a single post. Four live public Instagram embeds each offered only one direct file matching a previously tested 720p download.
 
 ### Download timing
 

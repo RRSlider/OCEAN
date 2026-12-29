@@ -73,7 +73,7 @@ Tap **⋮** beside the layout buttons for grid columns and silent preview contro
 - **Long press only** waits for you to hold a video. Hold it again to stop. Tap normally to play it with your preferred player.
 - **Off** keeps thumbnails still.
 
-**Preview style** is independent of when playback starts. Choose **Continuous** (default) or **Highlights** to jump between three timestamps about 2.2 seconds apart. Clips shorter than ten seconds stay continuous.
+**Preview style** is independent of when playback starts. Choose **Continuous** (default) or **Highlights** to sample eight points across a video for about one second each. Clips under 16 seconds play continuously.
 
 Animated previews use local files. Unsupported codecs and other storage providers may show only a still image or placeholder. Previews stop when you scroll, open another window or leave Completed. The private gallery stays separate and has no thumbnail previews.
 

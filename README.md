@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.0.2** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.2) · [Test results](DEVELOPMENT.md)
+**1.0.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.3) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.2 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.3 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -43,13 +43,13 @@ Use OCEAN for material you have permission to save. Some sites restrict direct r
 
 ## Select public Instagram posts
 
-1. Open an Instagram profile in OCEAN or share a profile link to OCEAN. Tap the download arrow and choose **Find public videos**.
-2. Choose a post to check its public player. For a batch, tap **Select posts**, check the posts you want and tap **Queue selected**.
+1. Open an Instagram profile in OCEAN and tap the download arrow. Choose **Scan posts and Reels** or **Quick preview**. From the Reels tab, choose **Scan Reels**.
+2. Keep the window open as OCEAN scrolls or tap **Stop and review**. Quick preview offers **Select posts**. Choose up to 30 videos across pages of 20 results, then tap **Queue selected**.
 3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Completed folder and posts already in the queue.
 
 On individual Instagram posts, OCEAN also checks embedded JSON for direct video versions matching the post. Only available files can be offered. A higher resolution may exist in a separate audio/video stream that OCEAN cannot save.
 
-The picker uses the site's public preview, which may contain only a few recent videos. It does not enumerate a whole account. For a single public Reel or post, use its direct link and choose **Open public player** if offered. Batch mode checks for a direct MP4 on the public player. Private posts, sign-in requirements, region restrictions and unavailable previews can prevent detection. Use only for content you have permission to save. OCEAN is independent of Instagram.
+Quick preview lists recent videos. The longer scan combines available posts and Reels and removes duplicates. Instagram may stop loading older posts. Signed-in scanning is unverified. For a single public Reel or post, use its direct link and choose **Open public player** if offered. Batch mode checks for a direct MP4 on the public player. Private posts, sign-in requirements, region restrictions and unavailable previews can prevent detection. Use only for content you have permission to save. OCEAN is independent of Instagram.
 
 ## Video detection
 

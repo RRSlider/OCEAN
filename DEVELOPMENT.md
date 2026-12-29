@@ -1,6 +1,12 @@
-# OCEAN 1.0.2 release checks
+# OCEAN 1.0.3 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.0.3
+
+508 local checks passed. The signed APK matched the Moto installation and passed alignment and signature checks with the same certificate as 1.0.2.
+
+On a signed-out Moto G7 Power using a Japanese VPN connection, Quick preview returned six videos. The combined scan found twelve distinct videos including the original six. Instagram prompted for sign-in or its app. No videos were queued. A controlled test returned 52 unique results across five overlapping sets. Selections persisted across three result pages. Signed-in scanning and complete account coverage remain unverified.
 
 ## Checks for 1.0.2
 

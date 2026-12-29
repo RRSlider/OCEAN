@@ -1,6 +1,24 @@
-# OCEAN 1.0.1 release checks
+# OCEAN 1.0.2 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.0.2
+
+505 local checks passed. The final build resumed a paused 20 MB transfer at byte 102524 with HTTP 206 and matched the original SHA-256. Verified the signed APK, alignment and signing certificate continuity. On a Moto G7 Power with Android 15, Highlights sampled a local clip near 7, 28 and 48 seconds. Switching back restored continuous playback. Detection found both direct formats on the MDN example. A controlled WebView fixture exposed lazy-loaded media in an open shadow root, nested structured video metadata and 720p and 1080p variants for a single post. Four live public Instagram embeds each offered only one direct file matching a previously tested 720p download.
+
+### Download timing
+
+The 1.0.2 transfer code was timed before the final preview-only change. Tests used the same phone and Japanese VPN connection, alternating which app went first. Each time runs from the final save tap to observing the complete file, excluding page load and picker time. Both apps saved all five files with matching SHA-256 hashes.
+
+| Nominal sample | OCEAN | Video Downloader 2.8.0 |
+| --- | ---: | ---: |
+| 1 MB | 2.09 s | 4.54 s |
+| 2 MB | 2.60 s | 4.03 s |
+| 5 MB | 4.96 s | 4.13 s |
+| 10 MB | 7.56 s | 6.17 s |
+| 20 MB, background | 11.61 s | 11.08 s |
+
+One run per size. Caching, server load and VPN variability can affect the results. The difference does not establish a sustained speed advantage.
 
 ## Checks for 1.0.1
 

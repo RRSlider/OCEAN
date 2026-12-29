@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.0.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.1) · [Test results](DEVELOPMENT.md)
+**1.0.2** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.2) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.2 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -47,6 +47,8 @@ Use OCEAN for material you have permission to save. Some sites restrict direct r
 2. Choose a post to check its public player. For a batch, tap **Select posts**, check the posts you want and tap **Queue selected**.
 3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Completed folder and posts already in the queue.
 
+On individual Instagram posts, OCEAN also checks embedded JSON for direct video versions matching the post. Only available files can be offered. A higher resolution may exist in a separate audio/video stream that OCEAN cannot save.
+
 The picker uses the site's public preview, which may contain only a few recent videos. It does not enumerate a whole account. For a single public Reel or post, use its direct link and choose **Open public player** if offered. Batch mode checks for a direct MP4 on the public player. Private posts, sign-in requirements, region restrictions and unavailable previews can prevent detection. Use only for content you have permission to save. OCEAN is independent of Instagram.
 
 ## Video detection
@@ -70,6 +72,8 @@ Tap **⋮** beside the layout buttons for grid columns and silent preview contro
 - **Automatic** starts one muted preview when scrolling settles. List and Grid rotate through visible tiles. Feed previews the video nearest the center. The thumbnail fades into continuous playback. Clips loop when they reach the end.
 - **Long press only** waits for you to hold a video. Hold it again to stop. Tap normally to play it with your preferred player.
 - **Off** keeps thumbnails still.
+
+**Preview style** is independent of when playback starts. Choose **Continuous** (default) or **Highlights** to jump between three timestamps about 2.2 seconds apart. Clips shorter than ten seconds stay continuous.
 
 Animated previews use local files. Unsupported codecs and other storage providers may show only a still image or placeholder. Previews stop when you scroll, open another window or leave Completed. The private gallery stays separate and has no thumbnail previews.
 

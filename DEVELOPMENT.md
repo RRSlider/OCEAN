@@ -1,6 +1,12 @@
-# OCEAN 0.8.0 release checks
+# OCEAN 0.9.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.9.0
+
+478 local checks passed. On a Moto G7 Power running Android 15, two queued sample downloads each finished at 1,128,375 bytes. Tested preview capture, closing a live tab, restoring normal tabs, dark page styling, the site switch and the dashboard. Both live pages exposed a title, blocked 20 requests each and reached video ready state 4. Counts vary by visit. These were player readiness checks, not complete playback or download tests for those pages.
+
+Device checks during development covered a separate private WebView profile, a private test cookie absent from normal browsing, selecting a writable folder, custom filename cleanup, resuming from a notification, the completion Play action, and rescanning after moving or deleting a file. No cellular, exhaustive site compatibility or independent Play Protect test was performed.
 
 ## Checks for 0.8.0
 

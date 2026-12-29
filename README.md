@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.8.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.8.0) · [Test results](DEVELOPMENT.md)
+**0.9.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.8.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -23,7 +23,7 @@ Tap **+** beside Tabs to open a new start page. You can also long-press supporte
 1. Download **OCEAN.apk** from this repository’s latest release. GitHub’s automatic ZIP and tar archives contain the documentation and notices.
 2. Open the APK. If prompted, allow your browser or file manager to install this app. You can revoke that permission after installation.
 3. Open **Settings → Try sample video · MDN**. Review the thumbnail and tap **Save**.
-4. Follow the transfer under **Progress**. Open **Completed** to play it or find the file in **Download/OCEAN**.
+4. Follow the transfer under **Progress**. Open **Completed** to play it or find the file in **Downloads/Ocean Downloader** by default.
 
 The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. Browsing and downloading work entirely in OCEAN. No external browser or root access is required.
 
@@ -35,9 +35,9 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 - **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Completed reuse cached previews when available. Completed otherwise reads frames locally.
 - **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
 - **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
-- **Duplicate checks** — OCEAN compares the current transfer, saved files and linked downloads. Renaming files or changing URLs can affect matching.
+- **Duplicate checks** — OCEAN compares the current transfer, the queue and files in the selected folder. Renaming files or changing URLs can affect matching.
 - **Background transfers** — One native download runs at a time. Android can reschedule it after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
-- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Add existing files through Completed. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
+- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Completed to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
 Use OCEAN for material you have permission to save. Some sites restrict direct requests or use streaming playlists, encrypted media or unsupported players. OCEAN does not assemble playlists, remove DRM or convert formats.
 
@@ -47,10 +47,19 @@ The first time you open a saved or linked video in **Completed**, choose a compa
 
 Use **Settings → Downloads → Default player** to choose again next time or always use OCEAN.
 
+## Tabs and privacy
+
+- Open **Tabs** for previews. Swipe a row sideways to close it or use ×. Reopen the last closed page from the same session.
+- **Settings → Restore normal tabs on launch** is off by default. It stores up to six full URLs locally, separately from history. Turning restoration off clears that session. Pages reload when selected. Forms and back stacks are not restored.
+- **Tabs → Private** opens a separate WebView profile with its own cookies. Use **End session** to close it. After an unexpected process exit, leftover private profile data is cleaned on the next private launch. Private windows do not save downloads, tab sessions or browsing history. Private browsing does not hide traffic from websites or network providers. Shared downloads are not a locked gallery.
+- **Settings → Dark websites** darkens light pages. Choose **Keep this site light** if colors look wrong.
+
 ## Manage downloads and history
 
-- **Progress** lets you pause, resume or cancel. A paused transfer stays paused until resumed. Servers without safe resume support can require a restart. Cancelling discards partial data.
-- **Completed** asks before permanently deleting an OCEAN file. Removing a linked file leaves its original intact.
+- **Progress** runs one transfer with up to 30 waiting. Move a waiting item to the front or remove it. Pause, resume and cancel affect the active item. Cancelling discards partial data. Links can expire while waiting.
+- **Completed** shows one folder at a time. Pull down at the top to rescan it. Tap the folder name to change locations or reset to **Downloads/Ocean Downloader**. Android limits the default view to files OCEAN can see. An explicitly chosen folder lists its immediate video files. Files moved outside it disappear after refresh.
+- **Upgrading** leaves existing files in place. Choose your former **Downloads/OCEAN** folder to view its videos. New downloads use the selected folder. Each queued transfer remembers its original destination. Custom destinations use a temporary MediaStore file and may require space for two copies.
+- Website titles and quality labels are used when available. Tap a video to play it. Use **⋮** to share or locate a video. Files downloaded by OCEAN also have rename and confirmed deletion options.
 - **History** is off by default. Turn it on to save up to 100 recent page addresses and titles locally. Remove individual entries or clear the list. Turning history off stops new entries and preserves existing ones.
 
 ## Block ads and trackers
@@ -61,7 +70,7 @@ Choose **Protection dashboard** or open **⋮ → Ads and trackers** for a sessi
 
 OCEAN includes [EasyList and EasyPrivacy](https://easylist.to/) and checks for replacements over HTTPS when the browser is active and filtering is on. Downloads use the default connection and can use mobile data. Disable **Update every four days** for manual updates. Failed updates leave the last valid rules available. Matching takes place locally. No page addresses or dashboard statistics are sent to the list provider.
 
-OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It skips path, resource-type, site-specific and cosmetic list rules. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Some ads, including ads from a video host itself, may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
+OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It also understands simple host/path prefixes and single-site class or ID hiding rules. It skips complex syntax and resource-specific rules. Normal tabs can block automatic cross-site navigation after page load. This can affect sign-ins. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Some ads, including ads from a video host itself, may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
 
 ## Network behavior
 
@@ -78,7 +87,7 @@ Use **Settings → App updates** to toggle **Check at launch** or select **Check
 ## Permissions and privacy
 
 - Internet and network state support browsing, downloads and release checks. The default search engine is DuckDuckGo.
-- Notifications report transfer progress. Boot permission supports Android’s persisted download job.
+- Notifications show progress, pause, resume, cancel and a playback shortcut. Android notification visibility settings apply. Boot permission supports Android’s persisted download job.
 - WebView can retain site cookies and cache. Pending transfers store links and resume information locally. Links can contain private tokens. Downloaded media is visible through Android’s shared storage.
 - Report issues with Android version, WebView version and steps to reproduce. Remove private URLs, cookies and identifiers before posting.
 

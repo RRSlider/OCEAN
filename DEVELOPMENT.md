@@ -1,6 +1,14 @@
-# OCEAN 0.9.3 release checks
+# OCEAN 1.0.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.0.0
+
+The signed APK passed 494 local checks, APK signature verification and ZIP alignment. The signing certificate matched 0.9.3. The phone received an in-place update. The update comparison recognized 1.0.0 as newer than 0.9.3.
+
+On a Moto G7 Power with Android 15, instrumentation checked the two-column default, three columns, List, Feed, filename search, empty results, pull-to-refresh and settings persistence across a process restart. The preview test observed moving frames, sampling at multiple points, rotation between visible tiles and handing playback over to a new video after scrolling. Long-press mode and disabled previews also passed.
+
+Opening a file menu or the locked private gallery stopped the preview. Backgrounding released the player. A normal tap opened the player picker. The test did not choose a new default player. Tests used four local portrait videos. They do not establish performance on every device, library size or codec. Play Protect classification was not verified.
 
 ## Checks for 0.9.3
 

@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.9.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.9.3) · [Test results](DEVELOPMENT.md)
+**1.0.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -8,9 +8,9 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
-Android 11 or newer · Experimental · No root required
+Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.9.3 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -52,6 +52,24 @@ The picker uses the site's public preview, which may contain only a few recent v
 ## Video detection
 
 OCEAN checks video elements, lazy-loaded sources, accessible embedded frames, media links and structured page metadata. File types appear beside quality labels. Playlists and partial media segments are excluded from the direct file picker. A detected link can still expire or fail verification.
+
+## Browse downloaded videos
+
+Open **Completed** to browse the selected folder. The default is a two-column grid. Tap a layout above the videos to switch at any time. OCEAN remembers your choice.
+
+| Layout | What you see |
+| --- | --- |
+| List | Compact rows with a thumbnail, filename, duration when available and file size |
+| Grid | Two columns by default, with a three-column option for more videos at once |
+| Feed | Large cards with full-width previews |
+
+Tap **⋮** beside the layout buttons for grid columns and silent preview controls. The **⋮** on a file opens that video's actions. Search filters the current folder in any layout. Pull down from the top of the videos to rescan.
+
+- **Automatic** starts one muted preview when scrolling settles. List and Grid rotate through visible tiles. Feed previews the video nearest the center. Longer videos sample several points, while short clips loop.
+- **Long press only** waits for you to hold a video. Hold it again to stop. Tap normally to play it with your preferred player.
+- **Off** keeps thumbnails still.
+
+Animated previews use local files. Unsupported codecs and other storage providers may show only a still image or placeholder. Previews stop when you scroll, open another window or leave Completed. The private gallery stays separate and has no thumbnail previews.
 
 ## Play saved videos with your phone’s player
 

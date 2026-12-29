@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.0.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.0) · [Test results](DEVELOPMENT.md)
+**1.0.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.1) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -63,9 +63,11 @@ Open **Completed** to browse the selected folder. The default is a two-column gr
 | Grid | Two columns by default, with a three-column option for more videos at once |
 | Feed | Large cards with full-width previews |
 
+Use **Sort** to order by date, name or file size in either direction. OCEAN remembers the selection. In a file’s **⋮** menu, **Open source page** revisits the page when OCEAN recorded a link. This stores a cleaned HTTPS address locally with the download even when browsing history is off. Some pages need parameters that were removed. Older files and imported videos may have no link.
+
 Tap **⋮** beside the layout buttons for grid columns and silent preview controls. The **⋮** on a file opens that video's actions. Search filters the current folder in any layout. Pull down from the top of the videos to rescan.
 
-- **Automatic** starts one muted preview when scrolling settles. List and Grid rotate through visible tiles. Feed previews the video nearest the center. Longer videos sample several points, while short clips loop.
+- **Automatic** starts one muted preview when scrolling settles. List and Grid rotate through visible tiles. Feed previews the video nearest the center. The thumbnail fades into continuous playback. Clips loop when they reach the end.
 - **Long press only** waits for you to hold a video. Hold it again to stop. Tap normally to play it with your preferred player.
 - **Off** keeps thumbnails still.
 

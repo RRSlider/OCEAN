@@ -1,6 +1,12 @@
-# OCEAN 1.0.0 release checks
+# OCEAN 1.0.1 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.0.1
+
+505 local checks passed. The APK passed signature and alignment checks and used the same certificate as 1.0.0. The installed APK matched the release file byte for byte.
+
+Moto G7 Power, Android 15, Japanese VPN connection. Tests covered six sort orders, persistence across tabs, reopening the MDN source page from a saved WebM, muted previews in all three layouts and player release in the background. Playback position advanced continuously across 15 samples taken about 400 ms apart on one local clip. A file copied in from outside OCEAN did not appear under Android’s default storage access.
 
 ## Checks for 1.0.0
 

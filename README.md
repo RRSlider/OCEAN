@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**0.7.9** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.7.9) · [Test results](DEVELOPMENT.md)
+**0.8.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v0.8.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Experimental · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.7.9 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 0.8.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -55,11 +55,13 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 
 ## Block ads and trackers
 
-**Settings → Ads and trackers** is on by default. The browser checks requests against a local list of known ad and tracking domains, hides common ad placeholders and restricts new windows. Filtering runs on the device and requires no extra app.
+Tap the **shield beside the address bar** and switch **Block ads on this site** off if a page refuses to load. OCEAN remembers the hostname and reloads the page. Tap the shield again to restore protection. A teal check means on. An amber slash means off. Third-party cookies stay disabled.
 
-If a video player or sign-in stops working, open Settings while viewing that page, select **Ads and trackers → Allow ads on this site**, then tap **Apply and reload**. The exception applies to the current hostname. You can also see the blocked request count for that page. Third-party cookies stay disabled.
+Choose **Protection dashboard** or open **⋮ → Ads and trackers** for a session-only pause, global controls, list updates and blocked request counts by site and source. Counts cover the last 50 sites with blocked requests in this app process. Clear them at any time. Permanent site exceptions are saved separately on your device.
 
-The built-in list has limited coverage. Ads served alongside the video by the same host may still appear. The filter only applies inside OCEAN.
+OCEAN includes [EasyList and EasyPrivacy](https://easylist.to/) and checks for replacements over HTTPS when the browser is active and filtering is on. Downloads use the default connection and can use mobile data. Disable **Update every four days** for manual updates. Failed updates leave the last valid rules available. Matching takes place locally. No page addresses or dashboard statistics are sent to the list provider.
+
+OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It skips path, resource-type, site-specific and cosmetic list rules. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Some ads, including ads from a video host itself, may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
 
 ## Network behavior
 

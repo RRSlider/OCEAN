@@ -13,3 +13,11 @@ and UnsignedLongs (C) 2011 The Guava Authors.
 Kotlin MathJVM includes portions derived from Boost special math functions,
 Copyright Eric Ford & Hubert Holin 2001, Boost Software License 1.0 (Boost-1.0.txt).
 Libraries converted to Android DEX for distribution. These terms cover their respective components.
+
+EasyList and EasyPrivacy
+The EasyList authors (https://easylist.to/). Distributed unchanged under Creative Commons Attribution-ShareAlike 3.0 Unported.
+https://creativecommons.org/licenses/by-sa/3.0/
+https://easylist.to/pages/licence.html
+https://easylist.to/easylist/easylist.txt
+https://easylist.to/easylist/easyprivacy.txt
+The license applies to the lists. OCEAN independently interprets unconditional domain rules and exceptions. No endorsement is implied.

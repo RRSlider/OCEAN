@@ -1,6 +1,10 @@
-# OCEAN 0.7.9 release checks
+# OCEAN 0.8.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 0.8.0
+
+Passed 465 local checks. The signed APK on a Moto G7 Power running Android 15 passed site toggle, site isolation, dashboard, clear-count and filter refresh checks. On two live pages via Japan, the browser blocked 20 and 19 requests respectively. Both HTML video elements reported ready state 4 with a source and no media error. Counts change between visits. These checks do not establish full playback, downloads or compatibility with every anti-adblock page.
 
 ## Checks for 0.7.9
 

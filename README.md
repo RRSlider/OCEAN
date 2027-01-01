@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.0.4** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.4) · [Test results](DEVELOPMENT.md)
+**1.1.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.1.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.4 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.1.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -39,11 +39,15 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 - **Background transfers** — Up to two downloads run at a time. Android can reschedule them after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
 - **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Completed to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
-### Save a supported HLS stream
+### Save an HLS or MPEG-DASH stream
 
-Start playback, tap the download arrow and choose a stream quality. If OCEAN offers **Open video player**, open it, press Play and tap the arrow again. Follow the segment count in **Progress**. The final file appears in **Completed** as MP4 or TS, depending on the source.
+Start playback, tap the download arrow and choose a quality. If prompted, choose **Open video player**, start playback there and tap the arrow again. The picker shows available codec information and prefers a quality your device reports it can play. Higher resolutions may need a different player. Detected WebVTT and SRT subtitles are listed but are not embedded.
 
-Support covers selected sites serving unencrypted, prerecorded HLS with audio and video together. Stream size may be unknown before downloading. Live playlists, encrypted media and separate audio tracks are unsupported. OCEAN does not remove DRM or convert formats. Only save material you have permission to download.
+If only a few qualities appear, let playback start and reopen the picker. Reloading the page may help if the player skipped the master playlist. OCEAN cannot offer resolutions the site never exposes.
+
+Follow segment progress in **Progress**. For compatible streams OCEAN joins separate audio and video or repackages MPEG-TS as MP4 without re-encoding. Leave room for temporary copies and allow time for processing after the last segment downloads. Look in **Completed** for the result.
+
+Use public HTTPS streams you have permission to save. Live, encrypted, changing-format and multi-period DASH streams are unsupported. Some servers require a session or reject byte ranges. File sizes may be unavailable before saving.
 
 ## Select public Instagram posts
 
@@ -51,13 +55,13 @@ Support covers selected sites serving unencrypted, prerecorded HLS with audio an
 2. Keep the window open as OCEAN scrolls or tap **Stop and review**. Quick preview offers **Select posts**. Choose up to 30 videos across pages of 20 results, then tap **Queue selected**.
 3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Completed folder and posts already in the queue.
 
-On individual Instagram posts, OCEAN also checks embedded JSON for direct video versions matching the post. Only available files can be offered. A higher resolution may exist in a separate audio/video stream that OCEAN cannot save.
+On individual Instagram posts, OCEAN also checks embedded JSON for direct video versions matching the post. Only available files can be offered. Public embeds may offer only one quality, even when a higher resolution exists elsewhere.
 
 Quick preview lists recent videos. The longer scan combines available posts and Reels and removes duplicates. Instagram may stop loading older posts. Signed-in scanning is unverified. For a single public Reel or post, use its direct link and choose **Open public player** if offered. Batch mode checks for a direct MP4 on the public player. Private posts, sign-in requirements, region restrictions and unavailable previews can prevent detection. Use only for content you have permission to save. OCEAN is independent of Instagram.
 
 ## Video detection
 
-OCEAN checks video elements, lazy-loaded sources, accessible embedded frames, media links and structured page metadata. File types appear beside quality labels. Playlists and partial media segments are excluded from the direct file picker. A detected link can still expire or fail verification.
+OCEAN checks video elements, lazy-loaded sources, accessible embedded frames, media links and structured page metadata. Direct links can include MOV, AVI, FLV and WMV. Playback depends on your player. File types appear beside quality labels. Playlists and partial media segments are excluded from the direct file picker. A detected link can still expire or fail verification.
 
 ## Browse downloaded videos
 

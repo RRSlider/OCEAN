@@ -1,6 +1,18 @@
-# OCEAN 1.0.4 release checks
+# OCEAN 1.1.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.1.0
+
+Tested on a Moto G7 Power running Android 15 through a Japanese VPN endpoint.
+
+- Two full HLS downloads ran concurrently before the final filter changes. The first saved 1080p AV1 and AAC in MP4 (869,307,873 bytes). The second repackaged 720p H.264 and AAC from MPEG-TS into MP4 (457,294,373 bytes). Packet timestamps covered both hour-long recordings. This checks continuity, not subjective playback quality.
+- With the final APK, both players started and the first, middle and last media samples downloaded. One player exposed five qualities from 144p to 1080p on the last run. Earlier runs sometimes exposed only a subset.
+- The final build recognized both files and their tracks in Completed. The stream parser accepted a byte-range fixture and rejected encrypted, live and gap fixtures.
+- A separate browser profile reproduced a 30-second pre-roll and four visible advertising frames. With updated filtering the main video played instead and the other page retained only its player frame. Site promotions may remain.
+- Public one-minute DASH and HLS samples with separate audio produced MP4 files with both tracks. Subtitle and MOV detection were checked separately.
+- Four signed-out Instagram posts exposed one matching 720p file each. Signed-in quality availability was not tested.
+- The installed APK matched the release candidate byte for byte. The signing certificate matched 1.0.4.
 
 ## Checks for 1.0.4
 

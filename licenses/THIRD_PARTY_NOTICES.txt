@@ -3,7 +3,7 @@ The following libraries are distributed under Apache License 2.0 (Apache-2.0.txt
 Google Tink Android 1.24.0 | Copyright Google LLC | https://github.com/tink-crypto/tink-java
 Android Open Source Project and AndroidX contributors
 https://github.com/androidx/media
-Media3 1.5.1 (common, container, datasource, decoder, extractor, database, exoplayer)
+Media3 1.5.1 (common, container, datasource, decoder, extractor, database, exoplayer, exoplayer-dash, exoplayer-hls)
 https://android.googlesource.com/platform/frameworks/support/
 AndroidX annotation-jvm 1.7.1, collection 1.2.0, core 1.8.0, exifinterface 1.3.6
 Google and the Guava Authors | https://github.com/google/guava

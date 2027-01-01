@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.1.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.1.0) · [Test results](DEVELOPMENT.md)
+**1.1.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.1.1) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.1.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.1.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -43,7 +43,7 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 
 Start playback, tap the download arrow and choose a quality. If prompted, choose **Open video player**, start playback there and tap the arrow again. The picker shows available codec information and prefers a quality your device reports it can play. Higher resolutions may need a different player. Detected WebVTT and SRT subtitles are listed but are not embedded.
 
-If only a few qualities appear, let playback start and reopen the picker. Reloading the page may help if the player skipped the master playlist. OCEAN cannot offer resolutions the site never exposes.
+On supported players OCEAN can recover the quality list from a single observed stream by checking the master playlist. If only a few qualities appear, let playback start and reopen the picker. Reloading the page may help if the player skipped the master playlist. OCEAN cannot offer resolutions the site never exposes.
 
 Follow segment progress in **Progress**. For compatible streams OCEAN joins separate audio and video or repackages MPEG-TS as MP4 without re-encoding. Leave room for temporary copies and allow time for processing after the last segment downloads. Look in **Completed** for the result.
 
@@ -129,7 +129,7 @@ Choose **Protection dashboard** or open **⋮ → Ads and trackers** for a sessi
 
 OCEAN includes [EasyList and EasyPrivacy](https://easylist.to/) and checks for replacements over HTTPS when the browser is active and filtering is on. Downloads use the default connection and can use mobile data. Disable **Update every four days** for manual updates. Failed updates leave the last valid rules available. Matching takes place locally. No page addresses or dashboard statistics are sent to the list provider.
 
-OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It also understands simple host/path prefixes and single-site class or ID hiding rules. It skips complex syntax and resource-specific rules. Normal tabs can block automatic cross-site navigation after page load. This can affect sign-ins. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Some ads, including ads from a video host itself, may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
+OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It also understands simple host/path prefixes and single-site class or ID hiding rules. It skips complex syntax and resource-specific rules. Normal tabs can block automatic cross-site navigation after page load. This can affect sign-ins. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Site-specific rules hide some pinned promotions, external recommendations and player links. Hiding an element may leave its network requests intact. Some ads may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
 
 ## Network behavior
 

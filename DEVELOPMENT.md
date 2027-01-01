@@ -1,6 +1,13 @@
-# OCEAN 1.1.0 release checks
+# OCEAN 1.1.1 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.1.1
+
+- Tested two playback pages on a Moto G7 Power with a verified Japan VPN exit. The test used normal playback and playlist inspection. No videos were saved.
+- The first picker showed 144p, 240p, 480p, 720p and 1080p. The repeat test removed the master playlist from observations and cleared resource timing entries. The picker recovered all five choices from one rendition.
+- The second player reported a single 720p level. The picker matched the displayed video height.
+- Checked visible promotion links before and after filtering. External recommendation cards disappeared while same-site cards remained. These checks cover the observed layouts only.
 
 ## Checks for 1.1.0
 

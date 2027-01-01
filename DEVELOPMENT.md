@@ -1,6 +1,15 @@
-# OCEAN 1.3.0 release checks
+# OCEAN 1.4.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.4.0
+
+The signed APK was installed on a Moto G7 Power running Android 15. The physical display remained off.
+
+- On a verified Japanese VPN connection, two live pages returned the expected five choices (144p, 240p, 480p, 720p and 1080p) and a single 720p choice. The five-choice case included estimates and recovered the list after the test removed the master playlist from observations. The single stream had no size estimate. No site video was queued or saved. Playback time did not advance while asleep, so these were detection and picker checks.
+- Checked visible promotion links, remaining same-site cards, custom host blocking, cosmetic rules and rejection of invalid filters. A local WebView fixture exposed direct and playlist sources in an open shadow root.
+- Verified the Library menu offered folder selection, multi-selection supported two tiles, and the local player played a generated silent 25-second clip on a virtual surface. A simulated vertical swipe advanced the queue. Removed the clip after testing. Android reported picture-in-picture capability but did not enter PiP with the phone asleep. The floating window remains unverified.
+- Navigation, playlist parsing, rate limiting and backup parser checks passed. The UI has not had a screen-on visual review. No real download or end-to-end duplicate test was run in this release.
 
 ## Checks for 1.3.0
 

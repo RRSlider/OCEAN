@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.3.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.3.0) · [Test results](DEVELOPMENT.md)
+**1.4.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.4.0) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Library and History into four tabs.
 
@@ -10,9 +10,32 @@ Search Library by filename or History by title and site. URL labels hide query s
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.3.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.4.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+
+## Changes in 1.4.0
+
+- Check more player metadata for direct video files, HLS, DASH and captions, including open shadow roots and accessible embedded frames. The picker can recognize the same media URL across different pages when it is queued, active or still saved in the selected folder. New saves store a local identifier for this check.
+- Open **Settings → Ads and trackers → Custom filters**. Add a domain such as `ads.example.org` to block that domain and its subdomains, or `example.org##.sponsor` to hide matching elements on one site. One rule per line. Emptying the list resets it. Some ads can still appear.
+- Long-press Library videos to select a play queue of up to 100, then choose **Play in OCEAN**. With long-press previews enabled, use **⋮ → Select videos to play**. Normal taps still respect your chosen phone player.
+- In OCEAN’s local player, double-tap the left or right side to seek ten seconds, swipe vertically to change videos, or tap **Mini player** on devices with picture-in-picture enabled. These controls do not apply to the private gallery or external players.
+- The Library menu includes folder selection and sorting. Swipe left on a transfer to open a cancellation prompt. Choose Keep to leave it running.
+- Hold a bookmark to prioritize it on the start page. New bookmarks can use cached site icons. Recent pages are optional when history is enabled.
 
 ## Changes in 1.3.0
+
+- Open the tab counter and choose Private. Hold the private tab counter for another tab, or tap it to switch and close. Up to six private tabs share one temporary profile separate from normal tabs. End session closes all private tabs. Private mode does not hide your IP address.
+- Hold a supported link and choose Open in background. The new tab waits until you select it before contacting the site.
+- Use the shield to request the desktop layout for this host. Websites decide whether to honor it.
+- In Settings, choose a black background or export and import bookmarks and display preferences. The JSON backup includes full bookmark links in plain text, which can include private tokens. It excludes sessions, cookies, history and private files.
+
+## Changes in 1.2.1
+
+- Settings now includes Wi-Fi only for download jobs and optional per-transfer speed limits. These controls apply to the transfer queue. Browsing and previews still use the default network. Wi-Fi detection depends on what Android reports to the app.
+- Progress shows combined throughput and an approximate remaining time when the total byte count and speed are known.
+- Stream choices show approximate sizes (≈) when bitrate and duration are available. Input byte totals precede any container conversion.
+- Temporary server errors get bounded retries. If a stream segment expires, OCEAN can reread the original playlist once. A changed playlist can require restarting, and an expired master link still needs a fresh visit.
+
+## Changes in 1.2.0
 
 - Hold the tab counter to open a new tab. Tap it for previews. Scroll up to reveal the address bar, pull down from the top to reload, or use Android Back.
 - Open Home, Reload and Bookmarks from the menu. The start page can show up to six saved bookmarks or a minimal view.
@@ -137,7 +160,7 @@ Choose **Protection dashboard** or open **⋮ → Ads and trackers** for a sessi
 
 OCEAN includes [EasyList and EasyPrivacy](https://easylist.to/) and checks for replacements over HTTPS when the browser is active and filtering is on. Downloads use the default connection and can use mobile data. Disable **Update every four days** for manual updates. Failed updates leave the last valid rules available. Matching takes place locally. No page addresses or dashboard statistics are sent to the list provider.
 
-OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It also understands simple host/path prefixes and single-site class or ID hiding rules. It skips complex syntax and resource-specific rules. Normal tabs can block automatic cross-site navigation after page load. This can affect sign-ins. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Site-specific rules hide some pinned promotions, external recommendations and player links. Hiding an element may leave its network requests intact. Some ads may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
+OCEAN supports unconditional whole-domain rules and exceptions, including subdomains. It also understands simple host/path prefixes and class or ID hiding rules for one or more sites, plus a limited set of data-attribute selectors. It skips complex syntax and resource-specific rules. Normal tabs can block automatic cross-site navigation after page load. This can affect sign-ins. OCEAN also has built-in domain rules, common ad-slot hiding and pop-up restrictions. Site-specific rules hide some pinned promotions, external recommendations and player links. Hiding an element may leave its network requests intact. Some ads may remain. The lists are by [The EasyList authors](https://easylist.to/) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). See [notices](licenses/THIRD_PARTY_NOTICES.txt).
 
 ## Network behavior
 

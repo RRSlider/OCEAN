@@ -1,6 +1,10 @@
-# OCEAN 1.2.1 release checks
+# OCEAN 1.3.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.3.0
+
+Screen-off checks on Android 15 covered deferred tabs, desktop mode by hostname, an in-memory bookmark backup round trip and rejection of non-HTTPS links. A separate test copy exercised private tab creation, switching, closure and secure window flags. Those UI checks used a single test process and did not validate process cleanup or forensic erasure. The signed app uses its dedicated private process. System file picker interaction was not tested.
 
 ## Checks for 1.2.1
 

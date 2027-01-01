@@ -1,6 +1,10 @@
-# OCEAN 1.1.1 release checks
+# OCEAN 1.2.0 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.2.0
+
+Ran the Java regression suite and installed the signed build over 1.1.1 on a Moto G7 Power. With the screen off, instrumentation exercised long-press tab creation, all four destinations, collapsed Library search and the anchored download sheet, including handle retention after content replacement. No transfer started. Visual appearance and physical gestures have not been assessed on the display.
 
 ## Checks for 1.1.1
 

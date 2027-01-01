@@ -1,29 +1,37 @@
 # OCEAN Browser · Android video downloader
 
-**1.1.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.1.1) · [Test results](DEVELOPMENT.md)
+**1.2.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.2.0) · [Test results](DEVELOPMENT.md)
 
-Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
+Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Library and History into four tabs.
 
-Search Completed by filename or History by title and site. URL labels hide query strings and fragments. Saved links retain their full destinations.
+Search Library by filename or History by title and site. URL labels hide query strings and fragments. Saved links retain their full destinations.
 
 **[Download OCEAN.apk](https://github.com/RRSlider/OCEAN/releases/latest/download/OCEAN.apk)** · [Release history and checksums](https://github.com/RRSlider/OCEAN/releases)
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.1.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.2.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+
+## Changes in 1.2.0
+
+- Hold the tab counter to open a new tab. Tap it for previews. Scroll up to reveal the address bar, pull down from the top to reload, or use Android Back.
+- Open Home, Reload and Bookmarks from the menu. The start page can show up to six saved bookmarks or a minimal view.
+- Open the quality picker as a bottom sheet. Selecting a file quality stores that preference for compatible choices. Reset it in Settings.
+- Find saved files in Library. Tap Search to filter or use the layout menu for folders. The library listens for file provider changes. Pull down to refresh manually if needed.
+- Hold a queued title and drag it to another queue position.
 
 ## Bookmarks and tabs
 
-Tap **☆** beside the address bar and choose **Save this page**. The bookmark list is stored on this device and includes the full HTTPS address and title. Tap a bookmark to open it, **+** to open it in a new tab or **×** to remove it with confirmation.
+Tap **⋮ → Bookmarks** and choose **Save this page**. The bookmark list is stored on this device and includes the full HTTPS address and title. Tap a bookmark to open it, **+** to open it in a new tab or **×** to remove it with confirmation.
 
-Tap **+** beside Tabs to open a new start page. You can also long-press supported HTTPS links and choose **Open in new tab**. OCEAN supports six open tabs.
+Hold the tab counter to open a new start page. You can also long-press supported HTTPS links and choose **Open in new tab**. OCEAN supports six open tabs.
 
 ## Install and try it
 
 1. Download **OCEAN.apk** from this repository’s latest release. GitHub’s automatic ZIP and tar archives contain the documentation and notices.
 2. Open the APK. If prompted, allow your browser or file manager to install this app. You can revoke that permission after installation.
 3. Open **Settings → Try sample video · MDN**. Review the thumbnail and tap **Save**.
-4. Follow the transfer under **Progress**. Open **Completed** to play it or find the file in **Downloads/Ocean Downloader** by default.
+4. Follow the transfer under **Progress**. Open **Library** to play it or find the file in **Downloads/Ocean Downloader** by default.
 
 The single APK includes the browser, native downloader and playback components. Keep Android System WebView up to date. Browsing and downloading work entirely in OCEAN. No external browser or root access is required.
 
@@ -32,12 +40,12 @@ The single APK includes the browser, native downloader and playback components. 
 Open a page or share an HTTPS link to OCEAN from another app. The arrow turns teal when OCEAN detects a player or source. Some pages expose the file only after you press Play.
 
 - **Save** — Choose **Download** and tap **Save**. For embedded MP4 links, OCEAN opens the video in a temporary media document and checks its resolution and duration when available. Your original tab stays open. Wait for the file to appear in **Progress** before closing the browser.
-- **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Completed reuse cached previews when available. Completed otherwise reads frames locally.
+- **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Library reuse cached previews when available. Library otherwise reads frames locally.
 - **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
 - **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
 - **Duplicate checks** — OCEAN compares both current transfers, the queue and files in the selected folder. Renaming files or changing URLs can affect matching.
 - **Background transfers** — Up to two downloads run at a time. Android can reschedule them after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
-- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Completed to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
+- **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Library to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
 ### Save an HLS or MPEG-DASH stream
 
@@ -45,7 +53,7 @@ Start playback, tap the download arrow and choose a quality. If prompted, choose
 
 On supported players OCEAN can recover the quality list from a single observed stream by checking the master playlist. If only a few qualities appear, let playback start and reopen the picker. Reloading the page may help if the player skipped the master playlist. OCEAN cannot offer resolutions the site never exposes.
 
-Follow segment progress in **Progress**. For compatible streams OCEAN joins separate audio and video or repackages MPEG-TS as MP4 without re-encoding. Leave room for temporary copies and allow time for processing after the last segment downloads. Look in **Completed** for the result.
+Follow segment progress in **Progress**. For compatible streams OCEAN joins separate audio and video or repackages MPEG-TS as MP4 without re-encoding. Leave room for temporary copies and allow time for processing after the last segment downloads. Look in **Library** for the result.
 
 Use public HTTPS streams you have permission to save. Live, encrypted, changing-format and multi-period DASH streams are unsupported. Some servers require a session or reject byte ranges. File sizes may be unavailable before saving.
 
@@ -53,7 +61,7 @@ Use public HTTPS streams you have permission to save. Live, encrypted, changing-
 
 1. Open an Instagram profile in OCEAN and tap the download arrow. Choose **Scan posts and Reels** or **Quick preview**. From the Reels tab, choose **Scan Reels**.
 2. Keep the window open as OCEAN scrolls or tap **Stop and review**. Quick preview offers **Select posts**. Choose up to 30 videos across pages of 20 results, then tap **Queue selected**.
-3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Completed folder and posts already in the queue.
+3. Leave the picker open while OCEAN checks each public player. Once queued, transfers can continue in the background. **View progress** shows the individual controls. Repeat selections skip recognized files in the current Library folder and posts already in the queue.
 
 On individual Instagram posts, OCEAN also checks embedded JSON for direct video versions matching the post. Only available files can be offered. Public embeds may offer only one quality, even when a higher resolution exists elsewhere.
 
@@ -65,7 +73,7 @@ OCEAN checks video elements, lazy-loaded sources, accessible embedded frames, me
 
 ## Browse downloaded videos
 
-Open **Completed** to browse the selected folder. The default is a two-column grid. Tap a layout above the videos to switch at any time. OCEAN remembers your choice.
+Open **Library** to browse the selected folder. The default is a two-column grid. Tap a layout above the videos to switch at any time. OCEAN remembers your choice.
 
 | Layout | What you see |
 | --- | --- |
@@ -83,17 +91,17 @@ Tap **⋮** beside the layout buttons for grid columns and silent preview contro
 
 **Preview style** is independent of when playback starts. Choose **Continuous** (default) or **Highlights** to sample eight points across a video for about one second each. Clips under 16 seconds play continuously.
 
-Animated previews use local files. Unsupported codecs and other storage providers may show only a still image or placeholder. Previews stop when you scroll, open another window or leave Completed. The private gallery stays separate and has no thumbnail previews.
+Animated previews use local files. Unsupported codecs and other storage providers may show only a still image or placeholder. Previews stop when you scroll, open another window or leave Library. The private gallery stays separate and has no thumbnail previews.
 
 ## Play saved videos with your phone’s player
 
-The first time you open a saved or linked video in **Completed**, choose a compatible phone player or OCEAN. OCEAN remembers that choice for future downloads without changing Android’s default. If the chosen app is unavailable for a file, choose another compatible app or use the built-in player. If none is available, OCEAN plays the file internally. External players receive read access to the selected file.
+The first time you open a saved or linked video in **Library**, choose a compatible phone player or OCEAN. OCEAN remembers that choice for future downloads without changing Android’s default. If the chosen app is unavailable for a file, choose another compatible app or use the built-in player. If none is available, OCEAN plays the file internally. External players receive read access to the selected file.
 
 Use **Settings → Downloads → Default player** to choose again next time or always use OCEAN.
 
 ## Tabs and privacy
 
-- Open **Tabs** for previews. Swipe a row sideways to close it or use ×. Reopen the last closed page from the same session.
+- Tap the tab counter for previews. Swipe a row sideways to close it or use ×. Reopen the last closed page from the same session.
 - **Settings → Restore normal tabs on launch** is off by default. It stores up to six full URLs locally, separately from history. Turning restoration off clears that session. Pages reload when selected. Forms and back stacks are not restored.
 - **Tabs → Private** opens a separate WebView profile with its own cookies. Use **End session** to close it. After an unexpected process exit, leftover private profile data is cleaned on the next private launch. Private windows do not save downloads, tab sessions or browsing history. Private browsing does not hide traffic from websites or network providers. Shared downloads are not a locked gallery.
 - **Settings → Dark websites** darkens light pages. Choose **Keep this site light** if colors look wrong.
@@ -101,19 +109,19 @@ Use **Settings → Downloads → Default player** to choose again next time or a
 ## Manage downloads and history
 
 - **Progress** runs up to two transfers with up to 30 waiting. Each transfer has its own progress, thumbnail and notification. Move a waiting item to the front or remove it. Pause, resume and cancel affect just the selected item. Pausing keeps its place in the two active slots. Cancelling discards partial data. Links can expire while waiting.
-- **Completed** shows one folder at a time. Pull down at the top to rescan it. Tap the folder name to change locations or reset to **Downloads/Ocean Downloader**. Android limits the default view to files OCEAN can see. An explicitly chosen folder lists its immediate video files. Files moved outside it disappear after refresh.
+- **Library** shows one folder at a time. Pull down at the top to rescan it. Use **⋮ → Choose download folder** to change locations or reset to **Downloads/Ocean Downloader**. Android limits the default view to files OCEAN can see. An explicitly chosen folder lists its immediate video files. Files moved outside it disappear after refresh.
 - **Upgrading** leaves existing files in place. Choose your former **Downloads/OCEAN** folder to view its videos. New downloads use the selected folder. Each queued transfer remembers its original destination. Custom destinations use a temporary MediaStore file and may require space for two copies.
 - Website titles and quality labels are used when available. Tap a video to play it. Use **⋮** to share or locate a video. Files downloaded by OCEAN also have rename and confirmed deletion options.
 - **History** is off by default. Turn it on to save up to 100 recent page addresses and titles locally. Remove individual entries or clear the list. Turning history off stops new entries and preserves existing ones.
 
 ## Private gallery and portable vaults
 
-Open **Completed → Private gallery**. Choose where private videos will live before moving them.
+Open **Library → Private gallery**. Choose where private videos will live before moving them.
 
 - **Local gallery** uses a 6–12 digit PIN and Android Keystore. Uninstalling OCEAN or clearing its data deletes these videos. Upgrading leaves them in place.
 - **Create portable vault** lets you choose an empty folder in shared storage, such as a new folder under Documents. Pick a long, unique passphrase of at least 12 characters. Save it somewhere safe. OCEAN needs temporary free space for an encrypted copy during imports.
 - To transfer older videos, unlock the portable vault and choose **Import local gallery**. Enter your local PIN. OCEAN copies and verifies the videos, keeping the originals. Repeat imports create duplicates. Check the copies before removing originals.
-- For new videos, open **⋮ → Move to private gallery** in Completed. Check the destination on the confirmation screen. OCEAN verifies the encrypted copy before removing the original. **Copy to private gallery** leaves the public file visible.
+- For new videos, open **⋮ → Move to private gallery** in Library. Check the destination on the confirmation screen. OCEAN verifies the encrypted copy before removing the original. **Copy to private gallery** leaves the public file visible.
 
 **After reinstalling**, choose **Open existing vault**, grant access to the same folder and enter the passphrase. Keep the entire folder together, including **ocean-v1.key** and every **.vault** file. Do not rename the files. Back up the folder separately. Losing the key file or forgetting the passphrase can permanently prevent recovery. Use a writable location that supports random access. The tested location was local shared storage on Android 15.
 

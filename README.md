@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.2.0** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.2.0) · [Test results](DEVELOPMENT.md)
+**1.2.1** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.2.1) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Library and History into four tabs.
 
@@ -10,9 +10,9 @@ Search Library by filename or History by title and site. URL labels hide query s
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.2.0 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.2.1 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
-## Changes in 1.2.0
+## Changes in 1.2.1
 
 - Hold the tab counter to open a new tab. Tap it for previews. Scroll up to reveal the address bar, pull down from the top to reload, or use Android Back.
 - Open Home, Reload and Bookmarks from the menu. The start page can show up to six saved bookmarks or a minimal view.
@@ -41,7 +41,7 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 
 - **Save** — Choose **Download** and tap **Save**. For embedded MP4 links, OCEAN opens the video in a temporary media document and checks its resolution and duration when available. Your original tab stays open. Wait for the file to appear in **Progress** before closing the browser.
 - **Video thumbnails** — OCEAN tries the matching player poster first. It can also use the page’s social preview on a single-video page or for a recognized main player with extra preview elements. The browser may request that image from the site. Progress and Library reuse cached previews when available. Library otherwise reads frames locally.
-- **Quality** — On supported pages the picker favors the highest available unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
+- **Quality** — On supported pages the picker favors a preferred compatible quality or the highest compatible unsaved quality. Sizes appear when the server provides a usable length. A missing size means the server did not confirm it.
 - **Preview** — The Save video window shows the filename, host and destination. OCEAN tries to capture a frame from the current player. For a direct file it may fetch up to 512 KiB before you tap Save to extract a frame. A play icon remains when the file needs more data or the server declines the request.
 - **Duplicate checks** — OCEAN compares both current transfers, the queue and files in the selected folder. Renaming files or changing URLs can affect matching.
 - **Background transfers** — Up to two downloads run at a time. Android can reschedule them after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
@@ -141,7 +141,7 @@ OCEAN supports unconditional whole-domain rules and exceptions, including subdom
 
 ## Network behavior
 
-OCEAN follows Android’s default connection. When upgrading from earlier versions, previous in-app connection requirements no longer apply. Pending downloads may resume over Wi-Fi or mobile data. Set any required traffic restrictions in Android before installing.
+OCEAN follows Android’s default connection. When upgrading from earlier versions, previous in-app connection requirements no longer apply. By default, pending downloads may resume over Wi-Fi or mobile data. Set any required traffic restrictions in Android before installing.
 
 ## Player selection
 

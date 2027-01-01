@@ -1,6 +1,10 @@
-# OCEAN 1.2.0 release checks
+# OCEAN 1.2.1 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.2.1
+
+The Moto passed the navigation checks, a local HLS range fixture (2,000 input bytes), unsupported playlist rejection, size and ETA calculations, and simulated rate limiting. Android reported Wi-Fi on the active VPN. No media file was downloaded. Live server failures, switching to cellular and sustained transfer speeds have not been tested in this build.
 
 ## Checks for 1.2.0
 

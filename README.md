@@ -1,6 +1,6 @@
 # OCEAN Browser · Android video downloader
 
-**1.0.3** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.3) · [Test results](DEVELOPMENT.md)
+**1.0.4** · [Release notes](https://github.com/RRSlider/OCEAN/releases/tag/v1.0.4) · [Test results](DEVELOPMENT.md)
 
 Browse HTTPS pages, choose a video quality, preview the file and save it for offline playback. OCEAN uses Android System WebView and organizes Browser, Progress, Completed and History into four tabs.
 
@@ -10,7 +10,7 @@ Search Completed by filename or History by title and site. URL labels hide query
 
 Android 11 or newer · Stable release · No root required
 
-**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.3 has not been verified. Keep Play Protect enabled and stop installation if warned.
+**Play Protect notice** — A user reported a warning after scanning 0.7.3. The cause is unresolved. The APK installer and its permission were removed in 0.7.4. Google’s assessment of 1.0.4 has not been verified. Keep Play Protect enabled and stop installation if warned.
 
 ## Bookmarks and tabs
 
@@ -39,7 +39,11 @@ Open a page or share an HTTPS link to OCEAN from another app. The arrow turns te
 - **Background transfers** — Up to two downloads run at a time. Android can reschedule them after you close OCEAN or reboot and unlock your device. After a force-stop, reopen OCEAN. Resume needs server support for ranges and a matching strong ETag. Changed files may restart. Expired links may need to be refreshed.
 - **Playback** — Direct MP4, WebM and MKV files are supported where Android has the necessary codecs. Choose a folder in Completed to see existing videos. Tap **Play** to use the existing page player or open a direct MP4 in OCEAN’s Media3 player. **Save buffered video** becomes available when Media3 has cached the complete file. The cache holds up to 512 MiB. The extra **Play & Cache** button for page videos is off by default.
 
-Use OCEAN for material you have permission to save. Some sites restrict direct requests or use streaming playlists, encrypted media or unsupported players. OCEAN does not assemble playlists, remove DRM or convert formats.
+### Save a supported HLS stream
+
+Start playback, tap the download arrow and choose a stream quality. If OCEAN offers **Open video player**, open it, press Play and tap the arrow again. Follow the segment count in **Progress**. The final file appears in **Completed** as MP4 or TS, depending on the source.
+
+Support covers selected sites serving unencrypted, prerecorded HLS with audio and video together. Stream size may be unknown before downloading. Live playlists, encrypted media and separate audio tracks are unsupported. OCEAN does not remove DRM or convert formats. Only save material you have permission to download.
 
 ## Select public Instagram posts
 

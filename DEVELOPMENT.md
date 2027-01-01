@@ -1,6 +1,19 @@
-# OCEAN 1.0.3 release checks
+# OCEAN 1.0.4 release checks
 
 The stable download remains on [Releases](https://github.com/RRSlider/OCEAN/releases/latest). OCEAN 0.7.0 uses a single browser and downloader. No separate browser is required.
+
+## Checks for 1.0.4
+
+508 existing checks and 12 new stream checks passed. The signed APK matched the installed Moto build byte for byte. Alignment and signature verification passed with the same signing certificate as 1.0.3.
+
+Two concurrent background transfers finished on a Moto G7 Power over a Japanese VPN connection. Both appeared in Completed. Packet timestamps confirmed that video and audio durations matched each playlist to within a second.
+
+| Format | Video and audio | Parts | Duration | Bytes |
+| --- | --- | ---: | ---: | ---: |
+| Fragmented MP4 | 720p AV1 and AAC | 934 | 1:02:10 | 315,021,139 |
+| MPEG-TS | 720p H.264 and AAC | 372 | 1:01:51 | 480,469,344 |
+
+These tests covered two supported sources. They do not establish compatibility with every HLS player or Android decoder.
 
 ## Checks for 1.0.3
 
